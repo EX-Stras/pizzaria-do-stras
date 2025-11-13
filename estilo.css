@@ -1,0 +1,95 @@
+@font-face {
+font-family: 'Patchouli';
+src: url('fontes/Patchouli.ttf') format('truetype');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(252, 190, 138, 0.312);
+    margin: 0;
+  
+   
+}
+
+ 
+.iniciotexto {
+    font-family: '', cursive;
+}
+
+header {
+    background-color: rgb(255, 119, 0);
+    font-family: "", cursive;
+    margin-top: 0px;
+    padding: 16px 16px;
+    margin: 0;
+}
+
+header .itens {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .itens a {
+    position: relative;
+    margin-right: 6px;
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 12px 8px;
+    border-radius: 20px;
+    font-weight: bold;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    justify-content: flex-end;
+    
+    
+}
+
+.organizacao {
+    /*encapsulamento semântico*/
+}
+
+hr {
+    height: 5px;
+    border-top: 1px solid black;
+    color: black;
+    box-shadow: 8px 0px 10px orange;
+}
+
+h1 {
+   font-family: 'Patchouli', cursive;
+   font-size: 50px;
+}
+
+.texto h1 {
+    color: rgb(0, 0, 0);
+    text-shadow: 1px 5px 5px orange;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top: 60px;
+    font-size: 70px; 
+}
+
+p {
+  font-family: 'Allura', cursive;
+  margin-left: 650px;
+  margin-top: -75px;
+  font-size: 35px;
+}
+
+img {
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    height: 300px;
+    position: relative;
+    left: 250px;
+    top: 170px;
+}
+
